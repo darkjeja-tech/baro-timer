@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <title>지원 · 바로 타이머 (Baro Timer)</title>
+  <style>
+    :root {
+      --ground: #F6F7F9;
+      --card: #FFFFFF;
+      --text: #111214;
+      --quiet: #5B616B;
+      --line: #E5E7EB;
+      --teal: #0E7490;
+      --teal-bg: #E6F6FA;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --ground: #101114;
+        --card: #1B1D22;
+        --text: #F4F5F7;
+        --quiet: #B6BAC4;
+        --line: #2C3038;
+        --teal: #67E8F9;
+        --teal-bg: rgb(103 232 249 / .12);
+      }
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      background: var(--ground);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Segoe UI", "Malgun Gothic", "Noto Sans KR", sans-serif;
+      line-height: 1.7;
+      font-size: 16px;
+      word-break: keep-all;
+      overflow-wrap: break-word;
+    }
+    .page {
+      width: 100%;
+      max-width: 720px;
+      margin: 0 auto;
+      padding: calc(28px + env(safe-area-inset-top)) 18px calc(48px + env(safe-area-inset-bottom));
+    }
+    .top { display: flex; align-items: center; gap: 12px; margin-bottom: 18px; }
+    .badge {
+      width: 44px; height: 44px; border-radius: 12px;
+      background: linear-gradient(160deg, #17A8BA, #0B6F86);
+      flex: 0 0 auto; display: grid; place-items: center;
+      color: #FFFFFF; font-weight: 800; font-size: 17px; letter-spacing: -0.02em;
+    }
+    .top h1 { margin: 0; font-size: 21px; letter-spacing: -0.02em; line-height: 1.3; }
+    .top p { margin: 2px 0 0; font-size: 13px; color: var(--quiet); }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 8px 20px 6px;
+      margin: 0 0 16px;
+    }
+    section { padding: 14px 0; border-bottom: 1px solid var(--line); }
+    section:last-child { border-bottom: 0; }
+    h2 { font-size: 17px; margin: 0 0 6px; letter-spacing: -0.01em; }
+    p { margin: 0 0 8px; }
+    ul { margin: 4px 0 8px; padding-left: 20px; }
+    li { margin: 3px 0; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 13px; background: var(--ground); border-radius: 6px; padding: 1px 5px;
+    }
+    a { color: var(--teal); }
+    .contact {
+      background: var(--teal-bg);
+      border-radius: 16px;
+      padding: 16px 18px;
+      margin: 0 0 16px;
+      font-weight: 700;
+    }
+    .contact span { display: block; font-weight: 500; font-size: 14px; color: var(--quiet); margin-top: 4px; }
+    hr.divider { border: 0; border-top: 1px solid var(--line); margin: 30px 0 22px; }
+    footer { margin-top: 22px; font-size: 13px; color: var(--quiet); text-align: center; }
+    footer a { color: var(--teal); text-decoration: none; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <div class="top">
+      <div class="badge" aria-hidden="true">바로</div>
+      <div>
+        <h1>지원 · Support</h1>
+        <p>바로 타이머 (Baro Timer)</p>
+      </div>
+    </div>
+
+    <p class="contact">
+      문의는 이메일로 보내 주세요 · Contact us by email
+      <span><a href="mailto:darkjeja@gmail.com">darkjeja@gmail.com</a></span>
+    </p>
+
+    <!-- ===================== KOREAN ===================== -->
+    <div lang="ko">
+      <div class="card">
+        <section>
+          <h2>알림이 오지 않아요</h2>
+          <ul>
+            <li>처음 타이머를 시작할 때 나오는 알림 권한 요청에서 <strong>허용</strong>을 눌렀는지 확인해 주세요.</li>
+            <li>아이폰 <code>설정 &gt; 알림 &gt; 바로 타이머</code>에서 “알림 허용”이 켜져 있는지 확인해 주세요.</li>
+            <li>알림 소리가 나지 않으면 무음 모드(벨소리 스위치)와 볼륨을 확인해 주세요.</li>
+            <li>바로 탭의 타이머는 설정한 시간이 끝날 때, 운동·집중 타이머는 전체 루틴이 끝날 때 알림이 한 번 울립니다.</li>
+          </ul>
+        </section>
+        <section>
+          <h2>화면을 꺼도 시간이 정확한가요?</h2>
+          <p>네. 앱이 백그라운드로 내려가거나 화면이 잠겨도 실제 종료 시각을 기준으로 시간을 계산합니다. 다만 백그라운드에서는 앱 자체 비프음 대신 예약해 둔 알림으로 시간을 알려 드립니다.</p>
+        </section>
+        <section>
+          <h2>내가 만든 타이머와 설정은 어디에 저장되나요?</h2>
+          <p>모두 아이폰 기기 안에만 저장됩니다. 서버로 보내지 않으며, 앱을 삭제하면 함께 지워집니다.</p>
+        </section>
+        <section>
+          <h2>요금이나 광고가 있나요?</h2>
+          <p>아니요. 바로 타이머는 완전 무료이고 광고·결제·로그인이 없습니다.</p>
+        </section>
+      </div>
+    </div>
+
+    <hr class="divider">
+
+    <!-- ===================== ENGLISH ===================== -->
+    <div lang="en">
+      <div class="card">
+        <section>
+          <h2>Notifications are not arriving</h2>
+          <ul>
+            <li>Make sure you tapped <strong>Allow</strong> when the notification permission prompt appeared as you started your first timer.</li>
+            <li>Check iPhone <code>Settings &gt; Notifications &gt; Baro Timer</code> and confirm notifications are allowed.</li>
+            <li>If there is no sound, check the ring/silent switch and the volume level.</li>
+            <li>Timers in the Baro tab notify once when the set time ends; workout and focus timers notify once when the whole routine ends.</li>
+          </ul>
+        </section>
+        <section>
+          <h2>Are timers accurate with the screen off?</h2>
+          <p>Yes. Remaining time is calculated from the real end time even while the app is in the background or the screen is locked. In the background, the scheduled local notification alerts you instead of the in-app beeps.</p>
+        </section>
+        <section>
+          <h2>Where are my timers and settings stored?</h2>
+          <p>Only on your iPhone. Nothing is sent to a server, and deleting the app removes them.</p>
+        </section>
+        <section>
+          <h2>Is there any cost or advertising?</h2>
+          <p>No. Baro Timer is completely free, with no ads, no payments, and no sign-in.</p>
+        </section>
+      </div>
+    </div>
+
+    <footer>
+      © 2026 바로 타이머 (Baro Timer) · <a href="./">개인정보처리방침 (Privacy Policy)</a> · <a href="mailto:darkjeja@gmail.com">darkjeja@gmail.com</a>
+    </footer>
+  </div>
+</body>
+</html>

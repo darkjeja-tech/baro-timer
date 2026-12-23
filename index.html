@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <title>개인정보처리방침 · 바로 타이머 (Baro Timer)</title>
+  <style>
+    :root {
+      --ground: #F6F7F9;
+      --card: #FFFFFF;
+      --text: #111214;
+      --quiet: #5B616B;
+      --line: #E5E7EB;
+      --teal: #0E7490;
+      --teal-bg: #E6F6FA;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --ground: #101114;
+        --card: #1B1D22;
+        --text: #F4F5F7;
+        --quiet: #B6BAC4;
+        --line: #2C3038;
+        --teal: #67E8F9;
+        --teal-bg: rgb(103 232 249 / .12);
+      }
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      background: var(--ground);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Segoe UI", "Malgun Gothic", "Noto Sans KR", sans-serif;
+      line-height: 1.7;
+      font-size: 16px;
+      word-break: keep-all;
+      overflow-wrap: break-word;
+    }
+    .page {
+      width: 100%;
+      max-width: 720px;
+      margin: 0 auto;
+      padding: calc(28px + env(safe-area-inset-top)) 18px calc(48px + env(safe-area-inset-bottom));
+    }
+    .top {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+    .badge {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: linear-gradient(160deg, #17A8BA, #0B6F86);
+      flex: 0 0 auto;
+      display: grid;
+      place-items: center;
+      color: #FFFFFF;
+      font-weight: 800;
+      font-size: 17px;
+      letter-spacing: -0.02em;
+    }
+    .top h1 {
+      margin: 0;
+      font-size: 21px;
+      letter-spacing: -0.02em;
+      line-height: 1.3;
+    }
+    .top p {
+      margin: 2px 0 0;
+      font-size: 13px;
+      color: var(--quiet);
+    }
+    .lang {
+      display: flex;
+      gap: 8px;
+      margin: 0 0 18px;
+      flex-wrap: wrap;
+    }
+    .lang a {
+      display: inline-block;
+      padding: 7px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: var(--card);
+      color: var(--text);
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 700;
+    }
+    .summary {
+      background: var(--teal-bg);
+      border-radius: 16px;
+      padding: 16px 18px;
+      margin: 0 0 18px;
+      font-weight: 700;
+      font-size: 16px;
+      line-height: 1.55;
+    }
+    .summary span { display: block; font-weight: 500; font-size: 14px; color: var(--quiet); margin-top: 4px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 8px 20px 6px;
+      margin: 0 0 16px;
+    }
+    section { padding: 14px 0; border-bottom: 1px solid var(--line); }
+    section:last-child { border-bottom: 0; }
+    h2 {
+      font-size: 17px;
+      margin: 0 0 6px;
+      letter-spacing: -0.01em;
+    }
+    h3 {
+      font-size: 15px;
+      margin: 14px 0 4px;
+      color: var(--teal);
+    }
+    p { margin: 0 0 8px; }
+    ul { margin: 4px 0 8px; padding-left: 20px; }
+    li { margin: 3px 0; }
+    .muted { color: var(--quiet); font-size: 14px; }
+    a { color: var(--teal); }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 13px;
+      background: var(--ground);
+      border-radius: 6px;
+      padding: 1px 5px;
+    }
+    hr.divider {
+      border: 0;
+      border-top: 1px solid var(--line);
+      margin: 30px 0 22px;
+    }
+    footer {
+      margin-top: 22px;
+      font-size: 13px;
+      color: var(--quiet);
+      text-align: center;
+    }
+    footer a { color: var(--teal); text-decoration: none; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <div class="top">
+      <div class="badge" aria-hidden="true">바로</div>
+      <div>
+        <h1>개인정보처리방침 · Privacy Policy</h1>
+        <p>바로 타이머 (Baro Timer) · 시행일 / Effective date: 2026-12-22</p>
+      </div>
+    </div>
+
+    <nav class="lang" aria-label="언어">
+      <a href="#ko">한국어</a>
+      <a href="#en">English</a>
+    </nav>
+
+    <!-- ===================== KOREAN ===================== -->
+    <div id="ko" lang="ko">
+      <p class="summary">
+        바로 타이머는 어떤 개인정보도 수집하거나 외부로 전송하지 않습니다.
+        <span>광고·분석·로그인·서버가 없으며, 인터넷 연결 없이 기기에서만 동작합니다.</span>
+      </p>
+
+      <div class="card">
+        <section>
+          <h2>1. 수집하는 정보</h2>
+          <p>바로 타이머는 이용자의 개인정보를 <strong>일체 수집하지 않습니다</strong>. 계정 가입이나 로그인이 없으며, 이름·이메일·전화번호·위치·연락처·사진·결제 정보·기기 식별자·사용 기록을 묻거나 저장하지 않습니다.</p>
+        </section>
+
+        <section>
+          <h2>2. 기기 안에만 저장되는 정보</h2>
+          <p>타이머를 편하게 쓰기 위한 설정값은 이용자의 기기 내부 저장소(<code>localStorage</code>)에만 저장되며, 어디로도 전송되지 않습니다.</p>
+          <ul>
+            <li>내가 만든 타이머의 이름·시간·아이콘</li>
+            <li>기본 타이머 버튼의 수정·숨김·순서 설정</li>
+            <li>운동(준비·운동·휴식·세트 수·마무리)과 집중(집중·휴식·반복) 시간 설정</li>
+            <li>앱을 열 때 시작할 탭 설정, 알림음 켜기/끄기 설정</li>
+          </ul>
+          <p>이 값들은 이용자의 기기에만 남고, 앱을 삭제하면 함께 삭제됩니다. 운영자가 열람할 수 있는 사본은 존재하지 않습니다.</p>
+        </section>
+
+        <section>
+          <h2>3. 알림 권한</h2>
+          <p>앱은 타이머가 끝나는 시각에 맞춰 <strong>기기 로컬 알림(Local Notifications)</strong>을 예약하기 위해 알림 권한을 요청합니다.</p>
+          <ul>
+            <li>알림은 이용자의 기기에서 타이머 종료 시각에 울리도록 기기 안에서만 예약됩니다.</li>
+            <li>원격 푸시 알림이 아니며, 알림 내용이 서버나 제3자에게 전송되지 않습니다.</li>
+            <li>알림 권한을 허용하지 않아도 앱의 모든 기능을 사용할 수 있으며, 앱 내 소리와 완료 화면으로 시간을 알려 줍니다.</li>
+            <li>권한은 아이폰 <code>설정 &gt; 알림 &gt; 바로 타이머</code>에서 언제든 바꿀 수 있습니다.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>4. 제3자 서비스·광고·분석</h2>
+          <p>바로 타이머에는 광고, 결제(인앱 구입), 소셜 로그인, 분석 도구, 추적 도구, 제3자 SDK가 전혀 없습니다. 앱은 어떤 서버와도 통신하지 않으며, 비행기 모드에서도 모든 기능이 동작합니다.</p>
+        </section>
+
+        <section>
+          <h2>5. 아동의 개인정보</h2>
+          <p>바로 타이머는 아동을 포함한 누구의 개인정보도 수집하지 않으므로, 아동의 개인정보를 별도로 수집·이용·공개하는 일이 없습니다.</p>
+        </section>
+
+        <section>
+          <h2>6. 보관 및 파기</h2>
+          <p>운영자가 보관하는 개인정보가 없습니다. 기기 내부에 저장된 설정값은 앱을 삭제하거나 기기의 앱 데이터를 지우면 바로 삭제됩니다.</p>
+        </section>
+
+        <section>
+          <h2>7. 방침의 변경</h2>
+          <p>이 방침이 바뀌는 경우에는 변경된 내용과 시행일을 이 페이지에 올립니다. 개인정보를 수집하지 않는 앱의 성격은 앞으로도 유지됩니다.</p>
+        </section>
+
+        <section>
+          <h2>8. 문의</h2>
+          <p>개인정보처리방침에 대한 문의는 아래 이메일로 보내 주세요.</p>
+          <p><strong>이메일:</strong> <a href="mailto:darkjeja@gmail.com">darkjeja@gmail.com</a></p>
+        </section>
+      </div>
+    </div>
+
+    <hr class="divider">
+
+    <!-- ===================== ENGLISH ===================== -->
+    <div id="en" lang="en">
+      <p class="summary">
+        Baro Timer does not collect or transmit any personal information.
+        <span>No ads, no analytics, no sign-in, no servers — it works entirely on your device, even offline.</span>
+      </p>
+
+      <div class="card">
+        <section>
+          <h2>1. Information We Collect</h2>
+          <p>Baro Timer <strong>collects no personal information at all</strong>. There is no account or sign-in, and we do not ask for or store your name, email address, phone number, location, contacts, photos, payment details, device identifiers, or usage history.</p>
+        </section>
+
+        <section>
+          <h2>2. Information Stored Only on Your Device</h2>
+          <p>Your preferences are saved only in your device's local storage (<code>localStorage</code>) and are never sent anywhere:</p>
+          <ul>
+            <li>Names, durations, and icons of timers you create</li>
+            <li>Edits, hidden items, and ordering of the built-in timer buttons</li>
+            <li>Workout settings (prep, work, rest, sets, cooldown) and focus settings (focus, rest, rounds)</li>
+            <li>Start tab preference and sound on/off setting</li>
+          </ul>
+          <p>This data stays on your device and is removed when you delete the app. No copy exists that the developer can access.</p>
+        </section>
+
+        <section>
+          <h2>3. Notification Permission</h2>
+          <p>The app asks for notification permission so it can schedule <strong>local notifications</strong> on your device for the moment a timer ends.</p>
+          <ul>
+            <li>Notifications are scheduled locally on your device only.</li>
+            <li>They are not remote push notifications; no notification content is sent to any server or third party.</li>
+            <li>The app works fully without notification permission; it still alerts you with in-app sound and a completion screen.</li>
+            <li>You can change the permission at any time in iPhone <code>Settings &gt; Notifications &gt; Baro Timer</code>.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>4. Third-Party Services, Ads, and Analytics</h2>
+          <p>Baro Timer contains no ads, no in-app purchases, no social login, no analytics, no tracking, and no third-party SDKs. The app communicates with no servers and works in airplane mode.</p>
+        </section>
+
+        <section>
+          <h2>5. Children's Privacy</h2>
+          <p>Baro Timer does not collect personal information from anyone, including children, so it does not collect, use, or disclose children's personal information.</p>
+        </section>
+
+        <section>
+          <h2>6. Data Retention and Deletion</h2>
+          <p>The developer retains no personal data. Data stored locally on your device is deleted when you delete the app or clear its app data.</p>
+        </section>
+
+        <section>
+          <h2>7. Changes to This Policy</h2>
+          <p>If this policy changes, the updated version and its effective date will be posted on this page. The app's nature of collecting no personal information will be maintained.</p>
+        </section>
+
+        <section>
+          <h2>8. Contact</h2>
+          <p>Questions about this privacy policy can be sent to:</p>
+          <p><strong>Email:</strong> <a href="mailto:darkjeja@gmail.com">darkjeja@gmail.com</a></p>
+        </section>
+      </div>
+    </div>
+
+    <footer>
+      © 2026 바로 타이머 (Baro Timer) · <a href="mailto:darkjeja@gmail.com">darkjeja@gmail.com</a>
+    </footer>
+  </div>
+</body>
+</html>
